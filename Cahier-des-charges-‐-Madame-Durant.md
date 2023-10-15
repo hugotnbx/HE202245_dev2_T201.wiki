@@ -24,7 +24,7 @@ Développer un outil de centralisation des sites des clients de Madame Durant po
 L'outil lui permettra de consacrer plus de temps de travail sur le développement de sites pour d'autres clients potentiels.
 
 ## Profil des utilisateurs
-* Madame Durant elle-même
+* L'outil sera exclusivement utilisé par Madame Durant elle-même.
 
 ## Fonctionnalités
 ### Liste des sites
