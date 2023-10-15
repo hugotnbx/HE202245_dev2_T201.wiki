@@ -70,7 +70,7 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 * Le produit sera développé en Python.
 
 ## Plan budgétaire
-La facturation peut encore être discuté mais se trouve aux alentours de 35€ (HTVA) par heure de travail prestée.
+La facturation peut encore être discutée mais se trouve aux alentours de 35€ (HTVA) par heure de travail prestée.
 
 Voici le nombre d'heures de travail estimées : 
 
