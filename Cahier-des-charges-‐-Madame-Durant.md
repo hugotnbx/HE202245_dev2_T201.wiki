@@ -9,7 +9,7 @@ Elle développe sur demande dans diverses technologies. Elle propose également 
 Elle souhaite perdre moins de temps à se rendre sur chaque hébergeur pour s'assurer du bon fonctionnement des sites de ses clients.
 
 ### Métier et Besoin
-L'outil vise à optimiser le temps de Madame Durand en centralisant la surveillance des sites de ses clients. 
+L'outil vise à optimiser le temps de Madame Durant en centralisant la surveillance des sites de ses clients, lui permettant de mieux gérer la maintenance de ces sites.
 
 ## Parties prenantes au projet
 ### Cliente
