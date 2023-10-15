@@ -2,7 +2,11 @@
 
 ## Présentation du contexte de la problématique
 ### Cliente
-Madame Géraldine Durant est une développeuse web full stack qui exerce en freelance depuis plus de 10 ans. Elle développe sur demande dans diverses technologies. Elle propose également la mise en production sur différents types d'hébergement et assure la maintenance lorsque le client le demande. Elle souhaite perdre moins de temps à se rendre sur chaque hébergeur pour s'assurer du bon fonctionnement des sites de ses clients.
+Madame Géraldine Durant est une développeuse web full stack qui exerce en freelance depuis plus de 10 ans. 
+
+Elle développe sur demande dans diverses technologies. Elle propose également la mise en production sur différents types d'hébergement et assure la maintenance lorsque le client le demande. 
+
+Elle souhaite perdre moins de temps à se rendre sur chaque hébergeur pour s'assurer du bon fonctionnement des sites de ses clients.
 
 ### Métier et Besoin
 L'outil vise à optimiser le temps de Madame Durand en centralisant la surveillance des sites de ses clients. 
