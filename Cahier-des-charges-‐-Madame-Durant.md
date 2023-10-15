@@ -16,4 +16,5 @@ Madame Géraldine Durant, Développeuse Web
 
 ## Objectif/justification du projet
 Développer un outil de centralisation des sites des clients de Madame Durant pour lui permettre d'être plus efficace dans son travail de maintenance. 
+
 L'outil lui permettra de consacrer plus de temps de travail sur le développement de sites pour d'autres clients potentiels.
