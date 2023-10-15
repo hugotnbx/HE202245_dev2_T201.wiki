@@ -34,6 +34,13 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 
 **Priorité** : Haute
 
+### Indicateurs de performances
+**Description** : Si un site n'est pas en bon état de fonctionnement, Madame Durant dispose d'indices de ce qui pourrait poser problème via des indicateurs de performances. Ceux-ci permettent de voir si il y a un problème au niveau du chargement de la page, du code, du serveur ou encore au niveau de la connectivité IP.
+
+**Type d'utilisateur** : Madame Durant
+
+**Priorité** : Moyenne
+
 ## Exigences non fonctionnelles
 * Une fois le produit développé, la cliente le prendra en charge pour s'occuper des maintenances et débogages éventuels.
 
