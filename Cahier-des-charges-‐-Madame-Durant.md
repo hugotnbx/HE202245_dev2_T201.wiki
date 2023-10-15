@@ -90,3 +90,6 @@ Le projet devant être fini pour mi-décembre, il durera 8 semaines et sera divi
 * Phase 1 (Semaines 1-2-3) : Analyse des besoins de la cliente et conception de l'outil.
 * Phase 2 (Semaines 4-5-6) : Développement de l'outil.
 * Phase 3 (Semaines 7-8) : Tests et déploiement de l'outil.
+
+### MVP
+Pour la première itération, l'outil sera déjà composé d'une première version basique du dashboard contenant quelques sites et leurs indicateurs d'état.
