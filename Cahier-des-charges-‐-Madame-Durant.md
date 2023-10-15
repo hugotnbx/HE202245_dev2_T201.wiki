@@ -49,10 +49,7 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 **Priorité** : Haute
 
 ### Système de notifications
-**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. 
-Cela lui permet d'avoir un temps de réaction plus court. 
-
-Dans le cas où le problème est considéré comme une urgence, Madame Durant est directement notifiée par SMS.
+**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. Dans le cas où le problème est considéré comme une urgence, Madame Durant est directement notifiée par SMS. Cela lui permet d'avoir un temps de réaction plus court.
 
 **Type d'utilisateur** : Madame Durant
 
@@ -72,4 +69,24 @@ Dans le cas où le problème est considéré comme une urgence, Madame Durant es
 
 * Le produit sera développé en Python.
 
+## Plan budgétaire
+La facturation peut encore être discuté mais se trouve aux alentours de 35€ (HTVA) par heure de travail prestée.
+
+Voici le nombre d'heures de travail estimées : 
+
+* Analyse des besoins et conception : 95h
+* Développement : 45h
+* Tests et déploiement : 50h
+
+En comptant ces 190 heures de travail estimées, le budget du projet devrait se trouver aux alentours de 6650€ (HTVA).
+
 ## Gestion du projet
+### Modèle de développement
+Ce projet sera mené via l'approche Agile avec des itérations hebdomadaires et des réunions de feedback avec la cliente seront organisées toutes les 2 semaines.
+
+### Plan de projet
+Le projet devant être fini pour mi-décembre, il durera 8 semaines et sera divisé en 3 phases : 
+
+* Phase 1 (Semaines 1-2-3) : Analyse des besoins de la cliente et conception de l'outil.
+* Phase 2 (Semaines 4-5-6) : Développement de l'outil.
+* Phase 3 (Semaines 7-8) : Tests et déploiement de l'outil.
