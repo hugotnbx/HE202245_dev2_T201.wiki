@@ -92,4 +92,4 @@ Le projet devant être fini pour mi-décembre, il durera 8 semaines et sera divi
 * Phase 3 (Semaines 7-8) : Tests et déploiement de l'outil.
 
 ### MVP
-Pour la première itération, l'outil sera déjà composé d'une première version basique du dashboard contenant quelques sites et leurs indicateurs d'état.
+Pour la première itération, l'outil sera déjà composé d'une première version basique du dashboard contenant quelques sites et leurs indicateurs d'état. Une première version de l'interface en ligne de commande est également disponible et permet de vérifier si le site est fonctionnel ou non.
