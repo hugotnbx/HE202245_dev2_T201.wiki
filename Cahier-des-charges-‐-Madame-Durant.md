@@ -49,7 +49,7 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 **Priorité** : Haute
 
 ### Système de notifications
-**Description** : 
+**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. Cela lui permet d'avoir un temps de réaction plus court.
 
 **Type d'utilisateur** : Madame Durant
 
