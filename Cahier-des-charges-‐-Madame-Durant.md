@@ -42,14 +42,17 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 **Priorité** : Moyenne
 
 ### Investigation d'un site
-**Description** : Madame Durant peut effectuer des investigations sur un site spécifique en utilisant une interface en ligne de commande. Cette interface lui permet de voir l'état du site, les différents ports ouverts sur le serveur, mais aussi le temps de chargement de la page d'accueil du site.
+**Description** : Madame Durant peut effectuer des investigations sur un site spécifique en utilisant une interface en ligne de commande. Cette interface lui permet de voir l'état du site, les différents ports ouverts sur le serveur, mais aussi le temps de chargement de la page d'accueil du site. L'interface permet de configurer pour chaque site les tests à appliquer, mais aussi à déterminer quelles sont les données à conserver dans l'historique de performances et de disponibilités.
 
 **Type d'utilisateur** : Madame Durant
 
 **Priorité** : Haute
 
 ### Système de notifications
-**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. Cela lui permet d'avoir un temps de réaction plus court.
+**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. 
+Cela lui permet d'avoir un temps de réaction plus court. 
+
+Dans le cas où le problème est considéré comme une urgence, Madame Durant est directement notifiée par SMS.
 
 **Type d'utilisateur** : Madame Durant
 
@@ -58,9 +61,15 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 ## Exigences non fonctionnelles
 * Une fois le produit développé, la cliente le prendra en charge pour s'occuper des maintenances et débogages éventuels.
 
-## Contraintes
-* Les sites développés peuvent être différents (statiques, dynamiques, basés sur des CMS)
+* Les notifications peuvent être activées/désactivées le soir et le week-end en fonction des préférences de la cliente.
 
-* Le produit sera développé en Python
+## Contraintes
+* Les sites développés peuvent être différents (statiques, dynamiques, basés sur des CMS).
+
+* Les tests réalisés peuvent être différents pour chaque site.
+
+* L'investigation d'un site spécifique se fera via une interface en ligne de commande.
+
+* Le produit sera développé en Python.
 
 ## Gestion du projet
