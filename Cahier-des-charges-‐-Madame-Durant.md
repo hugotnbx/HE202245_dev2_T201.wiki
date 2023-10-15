@@ -13,12 +13,28 @@ L'outil vise à optimiser le temps de Madame Durand en centralisant la surveilla
 
 ## Parties prenantes au projet
 ### Cliente
-Madame Géraldine Durant, Développeuse Web
+* Madame Géraldine Durant, Développeuse Web
 
 ### Prestataires
-Équipe de développement de la Haute École EPHEC
+* Équipe de développement de la Haute École EPHEC
 
 ## Objectif/justification du projet
 Développer un outil de centralisation des sites des clients de Madame Durant pour lui permettre d'être plus efficace dans son travail de maintenance. 
 
 L'outil lui permettra de consacrer plus de temps de travail sur le développement de sites pour d'autres clients potentiels.
+
+## Profil des utilisateurs
+* Madame Durant elle-même
+
+## Fonctionnalités
+
+
+## Exigences non fonctionnelles
+* Une fois le produit développé, la cliente le prendra en charge pour s'occuper des maintenances et débogages éventuels.
+
+## Contraintes
+* Les sites développés peuvent être différents (statiques, dynamiques, basés sur des CMS)
+
+* Le produit sera développé en Python
+
+## Gestion du projet
