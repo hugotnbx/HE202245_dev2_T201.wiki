@@ -41,6 +41,20 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 
 **Priorité** : Moyenne
 
+### Investigation d'un site
+**Description** : Madame Durant peut effectuer des investigations sur un site spécifique en utilisant une interface en ligne de commande. Cette interface lui permet de voir l'état du site, les différents ports ouverts sur le serveur, mais aussi le temps de chargement de la page d'accueil du site.
+
+**Type d'utilisateur** : Madame Durant
+
+**Priorité** : Haute
+
+### Système de notifications
+**Description** : 
+
+**Type d'utilisateur** : Madame Durant
+
+**Priorité** : Moyenne
+
 ## Exigences non fonctionnelles
 * Une fois le produit développé, la cliente le prendra en charge pour s'occuper des maintenances et débogages éventuels.
 
