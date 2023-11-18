@@ -28,26 +28,22 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 
 ## Fonctionnalités
 ### Liste des sites
-En tant que développeuse web, je veux pouvoir consulter une liste contenant tous les sites de mes clients dans lequel chaque site est accompagné d'un indicateur d'état afin de savoir si il est en bon état de fonctionnement ou si il y a un problème sur lequel je dois travailler.
+En tant que développeuse web, je veux via un dashboard, pouvoir consulter une liste contenant tous les sites de mes clients dans lequel chaque site est accompagné d'un indicateur d'état afin de savoir si il est en bon état de fonctionnement ou si il y a un problème sur lequel je dois travailler.
 
 **Priorité** : Haute
 
 ### Indicateurs de performances
-En tant que développeuse web, je veux via des indicateurs de performances, disposer d'indices si un site n'est pas en bon état de fonctionnement afin de savoir si le problème est localisé au niveau du chargement de la page, du code, du serveur ou encore au niveau de la connectivité IP.
+En tant que développeuse web, je veux via des indicateurs de performances, disposer d'indices si un site n'est pas en bon état de fonctionnement afin de savoir si le problème provient du chargement de la page, du code, du serveur ou encore de la connectivité IP.
 
 **Priorité** : Moyenne
 
 ### Investigation d'un site
-**Description** : Madame Durant peut effectuer des investigations sur un site spécifique en utilisant une interface en ligne de commande. Cette interface lui permet de voir l'état du site, les différents ports ouverts sur le serveur, mais aussi le temps de chargement de la page d'accueil du site. L'interface permet de configurer pour chaque site les tests à appliquer, mais aussi à déterminer quelles sont les données à conserver dans l'historique de performances et de disponibilités.
-
-**Type d'utilisateur** : Madame Durant
+En tant que développeuse web, je veux via une interface en ligne de commande, pouvoir effectuer des investigations sur un site spécifique afin de voir l'état de ce site, les différents ports ouverts sur le serveur et le temps de chargement de la page d'accueil du site. Je veux pouvoir configurer individuellement chaque site afin d'avoir des tests à appliquer personnalisés et de déterminer quelles données doivent être conserver dans l'historique de performances et de disponibilités.
 
 **Priorité** : Haute
 
 ### Système de notifications
-**Description** : Si un de ses sites rencontre un problème, Madame Durant est notifiée de ce problème sur son poste de travail principal. Dans le cas où le problème est considéré comme une urgence, Madame Durant est directement notifiée par SMS. Cela lui permet d'avoir un temps de réaction plus court.
-
-**Type d'utilisateur** : Madame Durant
+En tant que développeuse web, je veux disposer d'un système de notifications sur mon poste de travail principal afin d'être notifiée si un des sites de mes clients rencontre un problème. Je veux être notifiée directement par SMS si le problème est considéré comme une urgence afin d'avoir un temps de réaction plus court pour gérer immédiatement l'urgence.
 
 **Priorité** : Moyenne
 
