@@ -28,9 +28,7 @@ L'outil lui permettra de consacrer plus de temps de travail sur le développemen
 
 ## Fonctionnalités
 ### Liste des sites
-**Description** : Madame Durant peut consulter une liste contenant tous les sites de ses clients via un dashboard. Chaque site sera accompagné d'un indicateur d'état pour savoir si il est en bon état de fonctionnement ou si il y a un problème sur lequel il faut travailler.
-
-**Type d'utilisateur** : Madame Durant
+En tant que développeuse web, je veux pouvoir consulter une liste contenant tous les sites de mes clients dans lequel chaque site est accompagné d'un indicateur d'état afin de savoir si il est en bon état de fonctionnement ou si il y a un problème sur lequel je dois travailler.
 
 **Priorité** : Haute
 
