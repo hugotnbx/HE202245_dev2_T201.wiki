@@ -4,6 +4,6 @@
 
 # Planning
 
-
+![Planning](https://github.com/hugotnbx/HE202245_dev2_T201/blob/main/planning.png)
 
 # Analyse de l'état d'avancement
