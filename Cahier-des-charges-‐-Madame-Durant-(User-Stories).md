@@ -33,9 +33,7 @@ En tant que développeuse web, je veux pouvoir consulter une liste contenant tou
 **Priorité** : Haute
 
 ### Indicateurs de performances
-**Description** : Si un site n'est pas en bon état de fonctionnement, Madame Durant dispose d'indices de ce qui pourrait poser problème via des indicateurs de performances. Ceux-ci permettent de voir si il y a un problème au niveau du chargement de la page, du code, du serveur ou encore au niveau de la connectivité IP.
-
-**Type d'utilisateur** : Madame Durant
+En tant que développeuse web, je veux via des indicateurs de performances, disposer d'indices si un site n'est pas en bon état de fonctionnement afin de savoir si le problème est localisé au niveau du chargement de la page, du code, du serveur ou encore au niveau de la connectivité IP.
 
 **Priorité** : Moyenne
 
