@@ -248,7 +248,7 @@ class Fraction:
 # Code de test
 
 ```
-if __name__ == "__main__":
+    if __name__ == "__main__":
     h1 = Fraction(12, 24)
 
     print(f"Reduced form of the fraction : {h1}")
@@ -259,4 +259,5 @@ if __name__ == "__main__":
     print(f"Is zero : {h1.is_zero()}")
     print(f"Is integer : {h1.is_integer()}")
     print(f"Is proper : {h1.is_proper()}")
-    print(f"Is unit : {h1.is_unit()}")```
+    print(f"Is unit : {h1.is_unit()}")
+```
