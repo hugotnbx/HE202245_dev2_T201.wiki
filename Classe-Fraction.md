@@ -247,7 +247,8 @@ class Fraction:
 
 # Code de test
 
-```if __name__ == "__main__":
+```
+if __name__ == "__main__":
     h1 = Fraction(12, 24)
 
     print(f"Reduced form of the fraction : {h1}")
