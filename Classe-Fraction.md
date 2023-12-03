@@ -49,7 +49,6 @@ class Fraction:
         """
         This gets the numerator of the fraction
 
-        :pre: /
         :post: returns the numerator of the fraction
         """
         return self.__numerator
@@ -59,7 +58,6 @@ class Fraction:
         """
         This gets the denominator of the fraction
 
-        :pre: /
         :post: returns the denominator of the fraction
         """
         return self.__denominator
@@ -89,8 +87,7 @@ class Fraction:
         """
         This returns a textual representation of the reduced form of the fraction
 
-        PRE : /
-        POST : returns a string with the reduced form of the fraction
+        :post: returns a string with the reduced form of the fraction
         """
         return f"{self.numerator}/{self.denominator}"
 
@@ -100,10 +97,13 @@ class Fraction:
 
         A mixed number is the sum of an integer and a proper fraction
 
-        PRE : /
-        POST :
+        :post: returns a string with the fractions as a mixed number
         """
-        pass
+        integer = self.numerator // self.denominator
+        rest = self.numerator % self.denominator
+        proper_fraction = Fraction(rest, self.denominator)
+
+        return f"{integer} + {proper_fraction}"
 
     # ------------------ Operators overloading ------------------
 
@@ -192,7 +192,6 @@ class Fraction:
         """
         This returns the decimal value of the fraction
 
-        :pre: /
         :post: returns the decimal value of the fraction
         """
         return self.numerator / self.denominator
@@ -203,7 +202,6 @@ class Fraction:
         """
         This checks if a fraction's value is 0
 
-        :pre: /
         :post: returns if the fraction's value is 0 or not
         """
         return self.numerator == 0
@@ -212,7 +210,6 @@ class Fraction:
         """
         This checks if a fraction is integer (ex : 8/4, 3, 2/2, ...)
 
-        :pre: /
         :post: returns if the fraction's is an integer or not
         """
         return self.denominator == 1
@@ -221,7 +218,6 @@ class Fraction:
         """
         This checks if the absolute value of the fraction is < 1
 
-        :pre: /
         :post: returns if the fraction's absolute value is lower than 1 or not
         """
         return abs(float(self)) < 1
@@ -230,7 +226,6 @@ class Fraction:
         """
         This checks if a fraction's numerator is 1 in its reduced form
 
-        :pre: /
         :post: returns if the reduced fraction's numerator is 1 or not
         """
         return self.numerator == 1
@@ -239,27 +234,34 @@ class Fraction:
         """
         This checks if two fractions differ by a unit fraction
 
-        Two fractions are adjacents if the absolute value of the difference them is a unit fraction
+        Two fractions are adjacent if the absolute value of the difference them is a unit fraction
 
-        PRE : ?
-        POST : ?
+        :pre: other is a fraction
+        :post: returns if the current fraction and the other fractions are adjacent or not
         """
-        pass
+        sub = self - other
+
+        return abs(sub.numerator) == 1
 ```
 
 # Code de test
 
 ```
 if __name__ == "__main__":
-    h1 = Fraction(12, 24)
+    h1 = Fraction(3, 2)
 
     print(f"Reduced form of the fraction : {h1}")
+    print(f"Reduced form of the fraction as a mixed number : {h1.as_mixed_number()}")
     print(f"Float : {h1.__float__()}")
-    print(f"Equal :  {h1.__eq__(1 / 2)}")
-    print(f"Addition : {h1.__add__(1)}")
+    print(f"Equal :  {h1.__eq__(Fraction(1, 2))}")
+    print(f"Addition : {h1.__add__(Fraction(1, 2))}")
+    print(f"Subtraction : {h1.__sub__(Fraction(1, 2))}")
+    print(f"Multiplication : {h1.__mul__(Fraction(1, 2))}")
+    print(f"Division : {h1.__truediv__(Fraction(1, 2))}")
     print(f"Pow : {h1.__pow__(2)}")
     print(f"Is zero : {h1.is_zero()}")
     print(f"Is integer : {h1.is_integer()}")
     print(f"Is proper : {h1.is_proper()}")
     print(f"Is unit : {h1.is_unit()}")
+    print(f"Is adjacent : {h1.is_adjacent_to(Fraction(1, 2))}")
 ```
